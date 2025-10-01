@@ -1,0 +1,5 @@
+package com.huisa.entity;
+
+public class Producto {
+
+}

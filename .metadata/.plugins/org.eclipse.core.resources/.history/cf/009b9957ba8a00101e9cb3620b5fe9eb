@@ -1,0 +1,9 @@
+package com.huisa.config;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+public class KafkaProducer {
+
+	
+	@Autowired
+}
